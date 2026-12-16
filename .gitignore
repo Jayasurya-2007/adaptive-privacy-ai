@@ -1,0 +1,33 @@
+# Environment & Secrets (NEVER commit .env)
+.env
+.env.*
+!.env.example
+
+# Python / Backend
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local Storage & Runtime Data
+backend/storage/*.db
+backend/storage/*.sqlite*
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/faiss_index/*
+!backend/storage/faiss_index/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,18 @@
+PUBLIC RESEARCH BRIEF: LOCAL PRIVACY-PRESERVING AI ARCHITECTURES
+Publication Date: October 2026
+Category: Open Technical Whitepaper
+
+1. Executive Summary
+Modern personal productivity tools increasingly rely on large language models to summarize reports, answer domain-specific questions, and organize knowledge bases. However, transmitting personal or enterprise documents to third-party cloud inference endpoints introduces significant data governance risks, including unintended retention, unauthorized telemetry, and compliance exposure.
+
+2. Local-First Intelligence
+Running compact open-weight models locally on consumer hardware eliminates external network transmission of raw text. Combined with lightweight vector embeddings and local indexing engines such as FAISS, organizations can build fast retrieval-augmented generation (RAG) pipelines that keep all indexing and inference inside a controlled boundary.
+
+3. Key Benefits
+- Zero external API dependency for sensitive document queries
+- Deterministic latency on local compute nodes
+- Transparent auditability of retrieval and generation workflows
+- Modular separation between storage encryption and inference memory
+
+4. Conclusion
+Local intelligence paired with dynamic redaction provides a practical foundation for trustworthy document assistants.

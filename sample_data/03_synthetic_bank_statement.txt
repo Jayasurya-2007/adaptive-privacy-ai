@@ -1,0 +1,26 @@
+FIRST MERIDIAN COMMUNITY BANK (SYNTHETIC STATEMENT)
+Statement Period: 2026-09-01 to 2026-09-30
+
+Account Holder: Elena Rostova
+Mailing Address: 742 Evergreen Terrace, Apt 4B, Springfield, IL 62704
+Contact Email: elena.rostova.demo@example.org
+Phone Number: (555) 890-4321
+Government Tax ID / SSN: 900-45-6789
+Bank Account Number: 440019283746
+Routing Number: 021000021
+
+ACCOUNT SUMMARY
+Opening Balance: $12,450.00
+Total Deposits: $5,200.00
+Total Withdrawals: $3,180.50
+Closing Balance: $14,469.50
+
+TRANSACTION HISTORY
+2026-09-03 | Payroll Direct Deposit | +$2,600.00
+2026-09-05 | Metro Apartment Rentals | -$1,650.00
+2026-09-12 | Valley Utility Electric | -$142.30
+2026-09-17 | Payroll Direct Deposit | +$2,600.00
+2026-09-22 | Oakwood Grocery Co-op | -$288.20
+2026-09-28 | Auto Insurance Premium | -$1,100.00
+
+Please review this statement carefully and contact support at (555) 019-2834 for discrepancies.

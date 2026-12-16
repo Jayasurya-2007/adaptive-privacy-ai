@@ -1,0 +1,25 @@
+CURRICULUM VITAE (SYNTHETIC SAMPLE)
+
+Name: Jordan Vance
+Email: jordan.vance.demo@example.com
+Phone: +1 (555) 234-8910
+Address: 412 Oakridge Ave, Austin, TX 78701
+
+PROFESSIONAL SUMMARY
+Senior Software Engineer with 7 years of experience building distributed backend services, search pipelines, and security-focused web applications.
+
+EXPERIENCE
+Lead Platform Engineer — Northstar Systems (2023 – Present)
+- Architected FastAPI microservices handling 4,000 requests per second.
+- Implemented AES-256 envelope encryption for stored customer artifacts.
+- Reduced vector retrieval latency by 38% using quantized FAISS indexes.
+
+Software Engineer — Cedar Analytics (2020 – 2023)
+- Built React and TypeScript analytics dashboards for compliance teams.
+- Integrated automated document classification and audit trail logging.
+
+EDUCATION
+B.S. in Computer Science, State University of Technology (2019)
+
+CERTIFICATIONS
+- Certified Information Systems Security Associate (Synthetic)
